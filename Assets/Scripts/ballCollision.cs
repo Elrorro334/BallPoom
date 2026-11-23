@@ -12,6 +12,7 @@ public class ballCollision : MonoBehaviour
         if(collision.gameObject.CompareTag("Block"))
         {
             Destroy(collision.gameObject);
+            gameManager.DecreaseBlock();
         }
     }
 
